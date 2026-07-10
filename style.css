@@ -350,3 +350,145 @@ footer{
     margin-top:40px;
 }
 
+/*================ RESPONSIVE ================*/
+
+@media (max-width: 1024px){
+
+    header{
+        padding:40px 20px;
+    }
+
+    header h1{
+        font-size:48px;
+    }
+
+    section{
+        padding:40px 25px;
+    }
+
+    .jugadores{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .estadio-contenido{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .estadio-contenido p{
+        width:100%;
+        margin:20px 0;
+    }
+
+    .estadio-aside{
+        width:100%;
+    }
+
+    .tabla-precios{
+        width:100%;
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    header h1{
+        font-size:34px;
+        text-align:center;
+    }
+
+    header p{
+        font-size:18px;
+        text-align:center;
+    }
+
+    .titulo{
+        text-align:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:18px;
+        align-items:center;
+    }
+
+    section{
+        padding:35px 20px;
+    }
+
+    h2{
+        font-size:30px;
+    }
+
+    .tarjeta{
+        flex-direction:column;
+    }
+
+    .tarjeta img{
+        width:100%;
+        height:240px;
+    }
+
+    .jugadores{
+        grid-template-columns:1fr;
+    }
+
+    .estadio img{
+        width:100%;
+    }
+
+    .estadio-contenido{
+        gap:20px;
+    }
+
+    .estadio-contenido p{
+        width:100%;
+        margin:0;
+    }
+
+    .formulario{
+        width:100%;
+    }
+
+    .tabla-precios{
+        display:block;
+        overflow-x:auto;
+    }
+
+}
+
+
+@media (max-width:480px){
+
+    header{
+        padding:30px 15px;
+    }
+
+    .encabezado img{
+        width:80px;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    header p{
+        font-size:16px;
+    }
+
+    h2{
+        font-size:26px;
+    }
+
+    p,
+    .intro{
+        font-size:16px;
+    }
+
+    .contenido h3,
+    .jugador h3{
+        font-size:22px;
+    }
+
+}
